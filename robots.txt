@@ -2,4 +2,5 @@ User-agent: *
 Allow: /
 
 Sitemap: https://ujangsan-room-note.go-apgujeong-nrb.xyz/sitemap.xml
+
 Sitemap: https://ujangsan-room-note.go-apgujeong-nrb.xyz/sitemap-pages.xml
